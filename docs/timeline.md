@@ -86,6 +86,7 @@
 | 2026-11-29 | 09:35 | Apple | ✅ **تصحيح تاريخ الميلاد** في حساب Apple ليطابق سطر DOB في الهوية الوطنية، قبل رفع المستندات | [06](06-apple-developer.md) |
 | 2026-11-29 | قبل 09:44 | Apple | ✅ **رفع المستندات** للطلب M5QLJCC34R عبر developer.apple.com/contact/file-upload/: الهوية (الوجهان) والسجل الإنجليزي، مع Notes لكل ملف. النتيجة «Your documents are being processed» | [06](06-apple-developer.md#-رُفعت-المستندات-2026-11-29) |
 | 2026-11-29 | 09:44 | Apple | بريد **«We received your documents»**: «Thank you for providing the documents we requested. We will review them and follow up with you...». بانتظار المراجعة | [06](06-apple-developer.md#-رُفعت-المستندات-2026-11-29) |
+| 2026-11-29 | بعد 09:44 | Apple | رسالة متابعة ثانية على الحالة 103023331470: المستندات رُفعت للطلب M5QLJCC34R، وهل يلزم شيء آخر، ونحن جاهزون للدفع. النتيجة «Thanks for contacting us». الهاتف غير متاح (عطلة نهاية الأسبوع) | [06](06-apple-developer.md#-رُفعت-المستندات-2026-11-29) |
 | 2026-11-26 و 2026-11-29 | 02:25 (الثاني) | Google Play | بريدان من Play Console: «تم قبول الدعوة» و «Invitation accepted». يعني أن شخصاً قبل دعوة للانضمام لحساب Play Console. يُراجع من Play Console ← Users and permissions أنه شخص معروف | [05](05-google-play-console.md) |
 
 ## ما لم يحدث بعد
