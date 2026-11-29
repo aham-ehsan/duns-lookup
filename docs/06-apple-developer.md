@@ -388,9 +388,16 @@ MADAR ALTAMKEEN COMPANY
 - بعد **Submit** لا يمكن إضافة ملفات لنفس الرفع. إذا احتاجت Apple شيئاً آخر، ترسل طلباً جديداً.
 - **خطاب بدر لم يُرفع** (اختياري). يُجهّز إذا طلبت Apple إثباتاً إضافياً للتفويض.
 
-**الأوقات:** تاريخ الميلاد صُحّح 09:35 (بريد Apple «تم تحديث معلومات حساب Apple الخاص بك»)، والمستندات رُفعت قبل 09:44.
+**الأوقات:** تاريخ الميلاد صُحّح **09:35:35** (GMT+3)، والمستندات رُفعت قبل 09:44.
 
-**تأكيد الاستلام (2026-11-29، 09:44):** بريد من Apple Developer إلى `info@`: «**We received your documents.** Hello Khalid, Thank you for providing the documents we requested. We will review them and follow up with you...»
+**تأكيد تعديل تاريخ الميلاد (2026-11-29، 09:35):** بريد Apple بالعربي «**تم تحديث معلومات حساب Apple الخاص بك**»: «تم إجراء التغييرات التالية على حساب Apple الخاص بك info@tmkeen.com.sa بتاريخ ١٩ جمادى الآخرة ١٤٤٨ هـ الساعة ٩:٣٥:٣٥ ص بتوقيت GMT+3: **تاريخ الميلاد**». يؤكد أن التعديل تم على **حساب الشركة** وليس حساباً شخصياً.
+
+**تأكيد استلام المستندات (2026-11-29، 09:44):** بريد من `developer@email.apple.com` إلى `info@`:
+
+> **We received your documents.**
+> Hello Khalid,
+> Thank you for providing the documents we requested. We will review them and follow up with you as soon as possible.
+> The Apple Developer Relations Team
 
 **بعدها:** انتظار مراجعة Apple للمستندات، ثم التحقق من صلاحية التوقيع، ثم بريد الدفع. يُراجع صندوق `info@` يومياً.
 
