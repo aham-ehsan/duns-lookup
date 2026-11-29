@@ -371,6 +371,29 @@ MADAR ALTAMKEEN COMPANY
 
 يُحذف المجلد بعد موافقة Apple.
 
+### ✅ رُفعت المستندات (2026-11-29)
+
+**المسار:** https://developer.apple.com/contact/file-upload/ بحساب `info@tmkeen.com.sa` (الاسم Khalid Alfouzan) ← صفحة **Upload documents** («Provide the documents that Developer Support recently requested») ← ملف لكل خانة مع **Notes** ← **Add another file** للملف التالي ← **Continue** ← تحذير «You're about to submit... Once you submit, you won't be able to upload additional files» ← **Submit**.
+
+**النتيجة** (`contact/file-upload/upload/complete`): «**Your documents are being processed.**» والملفات الثلاثة بعلامة ✓:
+
+| الملف | Notes المكتوبة |
+|---|---|
+| `1-National-ID-Front.jpg` | Enrollment ID M5QLJCC34R - Applicant's government-issued photo ID (Saudi National ID Card), front side. |
+| `2-National-ID-Back.jpg` | Enrollment ID M5QLJCC34R - Applicant's government-issued photo ID (Saudi National ID Card), back side. |
+| `3-Commercial-Registration-English.pdf` | M5QLJCC34R - MADAR ALTAMKEEN COMPANY Commercial Registration (English). Also employment verification: page 2 lists KHALID ABDULLAH ALI ALFOUZAN as Member of the Governing Council. |
+
+**ملاحظات للمرة القادمة:**
+- خانة **Notes** تقبل **200 حرف** فقط (العداد يعرض الباقي)، والنص الأطول ينقطع بدون تنبيه.
+- بعد **Submit** لا يمكن إضافة ملفات لنفس الرفع. إذا احتاجت Apple شيئاً آخر، ترسل طلباً جديداً.
+- **خطاب بدر لم يُرفع** (اختياري). يُجهّز إذا طلبت Apple إثباتاً إضافياً للتفويض.
+
+**الأوقات:** تاريخ الميلاد صُحّح 09:35 (بريد Apple «تم تحديث معلومات حساب Apple الخاص بك»)، والمستندات رُفعت قبل 09:44.
+
+**تأكيد الاستلام (2026-11-29، 09:44):** بريد من Apple Developer إلى `info@`: «**We received your documents.** Hello Khalid, Thank you for providing the documents we requested. We will review them and follow up with you...»
+
+**بعدها:** انتظار مراجعة Apple للمستندات، ثم التحقق من صلاحية التوقيع، ثم بريد الدفع. يُراجع صندوق `info@` يومياً.
+
 **تحديث الحالة 103023331470 بالطلب الجديد (✅ أُرسل 2026-11-28، بعد إرسال الطلب الجديد):** أُرسل من https://developer.apple.com/contact/case/103023331470/solution/select ← **Email** ← صفحة «Send us a message» (الاسم Khalid Alfouzan، والحساب `info@tmkeen.com.sa`) ← الرسالة أدناه ← إرسال. النتيجة: «**Thanks for contacting us.** We'll review your message and get back to you as soon as possible.» على نفس Case ID 103023331470. الحالة المفتوحة تسأل عن الطلب الأول المسحوب، فتُحدَّث **برسالة واحدة على نفس الحالة**، وليس بحالة جديدة. تُرسل من صفحة الحالة ← **Email**، أو بالرد على بريد «Thanks for submitting your support request» (2026-11-24) في `info@`. Apple لا تعمل السبت والأحد، فالرد يُتوقع من يوم الإثنين. السطر «as we are preparing to publish our app» يُكتب فقط إذا كان صحيحاً.
 
 ```

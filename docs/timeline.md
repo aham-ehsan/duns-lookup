@@ -83,15 +83,17 @@
 | 2026-11-28 | 13:03 | Apple | 📄 بريد **«Review your Apple Developer Program enrollment»** للطلب M5QLJCC34R: «We can't verify your identity and your association with the enrolling entity». المطلوب: هوية بصورة لخالد، وإثبات صفته في الشركة، والسجل التجاري، بالإنجليزي، عبر developer.apple.com/contact/file-upload/ | [06](06-apple-developer.md#-apple-تطلب-مستندات-للطلب-m5qljcc34r-2026-11-28-1303) |
 | 2026-11-28 | 13:06 | Apple | تأكيد آلي من Apple Support باستلام رسالة الحالة 103023331470 | [06](06-apple-developer.md) |
 | 2026-11-28 | | Apple | فحص هوية خالد الوطنية: **ثنائية اللغة** (الاسم والتواريخ بالإنجليزي)، فلا تحتاج ترجمة. الجواز غير متاح. صور الهوية تبقى محلية ومستثناة من git | [06](06-apple-developer.md) |
-| 2026-11-29 | | Apple | ✅ **تصحيح تاريخ الميلاد** في حساب Apple ليطابق سطر DOB في الهوية الوطنية، قبل رفع المستندات | [06](06-apple-developer.md) |
+| 2026-11-29 | 09:35 | Apple | ✅ **تصحيح تاريخ الميلاد** في حساب Apple ليطابق سطر DOB في الهوية الوطنية، قبل رفع المستندات | [06](06-apple-developer.md) |
+| 2026-11-29 | قبل 09:44 | Apple | ✅ **رفع المستندات** للطلب M5QLJCC34R عبر developer.apple.com/contact/file-upload/: الهوية (الوجهان) والسجل الإنجليزي، مع Notes لكل ملف. النتيجة «Your documents are being processed» | [06](06-apple-developer.md#-رُفعت-المستندات-2026-11-29) |
+| 2026-11-29 | 09:44 | Apple | بريد **«We received your documents»**: «Thank you for providing the documents we requested. We will review them and follow up with you...». بانتظار المراجعة | [06](06-apple-developer.md#-رُفعت-المستندات-2026-11-29) |
+| 2026-11-26 و 2026-11-29 | 02:25 (الثاني) | Google Play | بريدان من Play Console: «تم قبول الدعوة» و «Invitation accepted». يعني أن شخصاً قبل دعوة للانضمام لحساب Play Console. يُراجع من Play Console ← Users and permissions أنه شخص معروف | [05](05-google-play-console.md) |
 
 ## ما لم يحدث بعد
 
 | العملية | الحالة |
 |---|---|
 | رد D&B على طلب تصحيح المنطقة | لم يُسجَّل إرسال الرد |
-| رفع مستندات Apple للطلب M5QLJCC34R | مطلوب منذ 2026-11-28 13:03: صورة الهوية (الوجهان) والسجل الإنجليزي، عبر developer.apple.com/contact/file-upload/ |
-| تحقق Apple من صلاحية التوقيع، ورابط دفع 99 دولاراً | بانتظار Apple (الطلب M5QLJCC34R)، بعد رفع المستندات. الطلب الأول W25Z4X84PN سُحب |
+| مراجعة Apple للمستندات، ثم التحقق من صلاحية التوقيع، ورابط دفع 99 دولاراً | بانتظار Apple (الطلب M5QLJCC34R). المستندات رُفعت 2026-11-29. الطلب الأول W25Z4X84PN سُحب |
 | رد دعم Apple على Case 103023331470 | أُرسل تحديث بالطلب الجديد 2026-11-28. الرد متوقع من الإثنين 2026-11-30 |
 | ~~تصحيح تاريخ الميلاد في حساب Apple~~ | ✅ صُحّح 2026-11-29 |
 | ~~تشغيل الموقع `tmkeen.com.sa`~~ | ✅ يعمل (فحص 2026-11-28). بقي: سياسة الخصوصية، وفحص الاتصال المتقطع |
