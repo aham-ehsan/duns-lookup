@@ -401,6 +401,20 @@ MADAR ALTAMKEEN COMPANY
 
 **بعدها:** انتظار مراجعة Apple للمستندات، ثم التحقق من صلاحية التوقيع، ثم بريد الدفع. يُراجع صندوق `info@` يومياً.
 
+**قرار المتابعة (2026-11-29):** طلب الإسراع أُرسل أمس 2026-11-28 على الحالة 103023331470، والمستندات استُلمت اليوم، واليوم الأحد عطلة عند Apple. رسالة ثانية الآن تكرار لا يسرّع المراجعة. **إذا لم يصل رد حتى الأربعاء 2026-12-02**، تُرسل هذه المتابعة على **نفس الحالة** (صفحة الحالة ← Email):
+
+```
+Hello,
+
+Following up on this case. We uploaded the requested documents for Enrollment ID M5QLJCC34R on November 29, 2026 (photo ID and Commercial Registration), and received your confirmation.
+
+Could you please let us know if anything else is needed to complete the verification? We are ready to complete the payment as soon as possible.
+
+Thank you,
+Khalid Alfouzan
+MADAR ALTAMKEEN COMPANY
+```
+
 **تحديث الحالة 103023331470 بالطلب الجديد (✅ أُرسل 2026-11-28، بعد إرسال الطلب الجديد):** أُرسل من https://developer.apple.com/contact/case/103023331470/solution/select ← **Email** ← صفحة «Send us a message» (الاسم Khalid Alfouzan، والحساب `info@tmkeen.com.sa`) ← الرسالة أدناه ← إرسال. النتيجة: «**Thanks for contacting us.** We'll review your message and get back to you as soon as possible.» على نفس Case ID 103023331470. الحالة المفتوحة تسأل عن الطلب الأول المسحوب، فتُحدَّث **برسالة واحدة على نفس الحالة**، وليس بحالة جديدة. تُرسل من صفحة الحالة ← **Email**، أو بالرد على بريد «Thanks for submitting your support request» (2026-11-24) في `info@`. Apple لا تعمل السبت والأحد، فالرد يُتوقع من يوم الإثنين. السطر «as we are preparing to publish our app» يُكتب فقط إذا كان صحيحاً.
 
 ```
