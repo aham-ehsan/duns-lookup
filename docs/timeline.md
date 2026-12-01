@@ -87,6 +87,7 @@
 | 2026-11-29 | قبل 09:44 | Apple | ✅ **رفع المستندات** للطلب M5QLJCC34R عبر developer.apple.com/contact/file-upload/: الهوية (الوجهان) والسجل الإنجليزي، مع Notes لكل ملف. النتيجة «Your documents are being processed» | [06](06-apple-developer.md#-رُفعت-المستندات-2026-11-29) |
 | 2026-11-29 | 09:44 | Apple | بريد **«We received your documents»**: «Thank you for providing the documents we requested. We will review them and follow up with you...». بانتظار المراجعة | [06](06-apple-developer.md#-رُفعت-المستندات-2026-11-29) |
 | 2026-11-29 | بعد 09:44 | Apple | رسالة متابعة ثانية على الحالة 103023331470: المستندات رُفعت للطلب M5QLJCC34R، وهل يلزم شيء آخر، ونحن جاهزون للدفع. النتيجة «Thanks for contacting us»، ووصل بريد تأكيد آلي من Apple Developer Program Support بنفس رقم الحالة. الهاتف غير متاح (عطلة نهاية الأسبوع) | [06](06-apple-developer.md#-رُفعت-المستندات-2026-11-29) |
+| 2026-12-01 | قبل 08:32 | Apple | صفحة الحساب developer.apple.com/account ما زالت تعرض «**Your enrollment is being processed.** Your enrollment ID is M5QLJCC34R»، واسم الفريق «MADAR ALTAMKEEN COMPANY (**Pending**)». لم يُسجَّل رد من Apple على المستندات أو على الحالة 103023331470 بعد | [06](06-apple-developer.md#الحالة-في-2026-12-01) |
 | 2026-11-26 و 2026-11-29 | 02:25 (الثاني) | Google Play | بريدان من Play Console: «تم قبول الدعوة» و «Invitation accepted». يعني أن شخصاً قبل دعوة للانضمام لحساب Play Console. يُراجع من Play Console ← Users and permissions أنه شخص معروف | [05](05-google-play-console.md) |
 
 ## ما لم يحدث بعد
@@ -95,7 +96,7 @@
 |---|---|
 | رد D&B على طلب تصحيح المنطقة | لم يُسجَّل إرسال الرد |
 | مراجعة Apple للمستندات، ثم التحقق من صلاحية التوقيع، ورابط دفع 99 دولاراً | بانتظار Apple (الطلب M5QLJCC34R). المستندات رُفعت 2026-11-29. الطلب الأول W25Z4X84PN سُحب |
-| رد دعم Apple على Case 103023331470 | أُرسل تحديث بالطلب الجديد 2026-11-28. الرد متوقع من الإثنين 2026-11-30 |
+| رد دعم Apple على Case 103023331470 | أُرسل تحديث بالطلب الجديد 2026-11-28، ومتابعة ثانية 2026-11-29. حتى 2026-12-01 08:32 لم يُسجَّل رد، والخطوة التالية طلب اتصال من صفحة الحالة في يوم عمل |
 | ~~تصحيح تاريخ الميلاد في حساب Apple~~ | ✅ صُحّح 2026-11-29 |
 | ~~تشغيل الموقع `tmkeen.com.sa`~~ | ✅ يعمل (فحص 2026-11-28). بقي: سياسة الخصوصية، وفحص الاتصال المتقطع |
 
