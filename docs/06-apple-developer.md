@@ -434,13 +434,15 @@ MADAR ALTAMKEEN COMPANY
 
 **محاولة الاتصال (2026-12-01، 08:51):** صفحة الحالة عرضت **Call: «Phone support is currently unavailable. See phone support hours»**، لأن الوقت قبل ساعات الدعم. صفحة الساعات https://developer.apple.com/contact/phone/ لا تذكر السعودية ولا الشرق الأوسط. أقرب سطر هو آخر صف في جدول Europe: «**Other | English | Mon-Fri, 08:00–17:00 GMT**»، أي **11:00 إلى 20:00 بتوقيت الرياض، من الإثنين إلى الجمعة**. هذا استنتاج وليس مؤكداً، لكنه يتوافق مع أن الاتصال كان غير متاح الساعة 08:51 بتوقيت الرياض. الخطوة: إعادة المحاولة بعد 11:00.
 
-**⚠️ بريد لم يُعالَج (اكتُشف 2026-12-01 مساءً):** في صندوق `info@` بريد من **Apple Developer** بتاريخ **2026-11-28** عنوانه «**Action required: Please verify your work email address.**»، وبدايته: «Hello Khalid, You've provided this email address to enroll your organization in the Apple ...». وصل مع إرسال الطلب M5QLJCC34R، ولم يُفتح ولم يُوثَّق وقتها. إذا كانت Apple تنتظر هذا التحقق، فهو سبب محتمل لبقاء الطلب **Pending** وعدم وصول بريد الدفع. المطلوب:
+**بريد «Action required: Please verify your work email address» (فُحص 2026-12-01 مساءً):**
 
-1. فتح البريد والتأكد أن عنوان المرسل ينتهي بـ `@email.apple.com` أو `@apple.com`.
-2. الضغط على زر أو رابط التحقق، والتأكد أن الصفحة التي تفتح على نطاق `apple.com`.
-3. توثيق نص البريد كاملاً ونتيجة التحقق هنا.
+- **المرسل:** Apple Developer `<developer@email.apple.com>` (موثّق).
+- **الوقت:** السبت 2026-11-28، 12:58.
+- **النص:** «Hello Khalid, You've provided this email address to enroll your organization in the Apple Developer Program. To verify that this work email address belongs to you, ...»، ومعه رمز تحقق من 6 خانات. الرمز لا يُحفظ في الريبو.
 
-**الدرس:** كل بريد من Apple يُفتح ويُقرأ كاملاً يوم وصوله، خصوصاً ما يبدأ بـ «Action required».
+**النتيجة:** هذا **رمز تحقق لمرة واحدة** يُرسل أثناء تعبئة نموذج التسجيل، للتأكد أن بريد العمل `info@tmkeen.com.sa` يخصّنا. النموذج لا يكتمل بدونه، والطلب M5QLJCC34R أُرسل بعده (12:58، ثم «Your program enrollment has been received»). فهو **ليس سبب التأخير ولا يحتاج إجراء**. العنوان «Action required» يخص لحظة التسجيل فقط.
+
+**الدرس:** كل بريد من Apple يُفتح ويُقرأ كاملاً يوم وصوله، حتى لو كان متوقعاً.
 
 **تحديث الحالة 103023331470 بالطلب الجديد (✅ أُرسل 2026-11-28، بعد إرسال الطلب الجديد):** أُرسل من https://developer.apple.com/contact/case/103023331470/solution/select ← **Email** ← صفحة «Send us a message» (الاسم Khalid Alfouzan، والحساب `info@tmkeen.com.sa`) ← الرسالة أدناه ← إرسال. النتيجة: «**Thanks for contacting us.** We'll review your message and get back to you as soon as possible.» على نفس Case ID 103023331470. الحالة المفتوحة تسأل عن الطلب الأول المسحوب، فتُحدَّث **برسالة واحدة على نفس الحالة**، وليس بحالة جديدة. تُرسل من صفحة الحالة ← **Email**، أو بالرد على بريد «Thanks for submitting your support request» (2026-11-24) في `info@`. Apple لا تعمل السبت والأحد، فالرد يُتوقع من يوم الإثنين. السطر «as we are preparing to publish our app» يُكتب فقط إذا كان صحيحاً.
 
