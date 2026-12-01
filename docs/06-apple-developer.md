@@ -432,6 +432,8 @@ MADAR ALTAMKEEN COMPANY
 
 يُراجع صندوق `info@tmkeen.com.sa` (ومجلد Spam) قبل الاتصال، لأن طلب Apple قد يكون وصل بالبريد.
 
+**محاولة الاتصال (2026-12-01، 08:51):** صفحة الحالة عرضت **Call: «Phone support is currently unavailable. See phone support hours»**، لأن الوقت قبل ساعات الدعم. صفحة الساعات https://developer.apple.com/contact/phone/ لا تذكر السعودية ولا الشرق الأوسط. أقرب سطر هو آخر صف في جدول Europe: «**Other | English | Mon-Fri, 08:00–17:00 GMT**»، أي **11:00 إلى 20:00 بتوقيت الرياض، من الإثنين إلى الجمعة**. هذا استنتاج وليس مؤكداً، لكنه يتوافق مع أن الاتصال كان غير متاح الساعة 08:51 بتوقيت الرياض. الخطوة: إعادة المحاولة بعد 11:00.
+
 **تحديث الحالة 103023331470 بالطلب الجديد (✅ أُرسل 2026-11-28، بعد إرسال الطلب الجديد):** أُرسل من https://developer.apple.com/contact/case/103023331470/solution/select ← **Email** ← صفحة «Send us a message» (الاسم Khalid Alfouzan، والحساب `info@tmkeen.com.sa`) ← الرسالة أدناه ← إرسال. النتيجة: «**Thanks for contacting us.** We'll review your message and get back to you as soon as possible.» على نفس Case ID 103023331470. الحالة المفتوحة تسأل عن الطلب الأول المسحوب، فتُحدَّث **برسالة واحدة على نفس الحالة**، وليس بحالة جديدة. تُرسل من صفحة الحالة ← **Email**، أو بالرد على بريد «Thanks for submitting your support request» (2026-11-24) في `info@`. Apple لا تعمل السبت والأحد، فالرد يُتوقع من يوم الإثنين. السطر «as we are preparing to publish our app» يُكتب فقط إذا كان صحيحاً.
 
 ```
