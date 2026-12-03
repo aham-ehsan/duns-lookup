@@ -94,6 +94,7 @@
 | 2026-12-01 | 16:54 | Google Workspace | بريد Google Payments «تم استلام الدفعة»: دفعة 2.94 € لاشتراك Google Workspace. لا علاقة له بـ Apple | — |
 | 2026-12-02 | 01:45 | Google Workspace | بريد Google Payments «مستنداتك في Google Workspace أصبحت جاهزة»: فاتورة `tmkeen.com.sa` الأخيرة مرفقة PDF (لدفعة 2.94 € في 2026-12-01). لا علاقة له بـ Apple | — |
 | 2026-12-02 | قبل 08:48 | Apple | فحص صندوق `info@`: **لا جديد من Apple** منذ 2026-11-29 (لا بريد دفع، ولا طلب إضافي، ولا رفض). الخطوة: الاتصال اليوم بعد 11:00 من صفحة الحالة 103023331470 | [06](06-apple-developer.md#الحالة-في-2026-12-01) |
+| 2026-12-03 | بعد 11:02 | Apple | **الاتصال صار متاحاً** (الخميس): صفحة الحالة 103023331470 ← **Call** ← «Talk to Apple Developer Support. Request a phone call» (`solution/CONTACT.CALL.C2C/details`). الاسم والحساب معبّآن (Khalid Alfouzan، `info@`)، ورمز الدولة الافتراضي **1** ويُغيَّر إلى **966**. يؤكد تقدير الساعات (بعد 11:00 بتوقيت الرياض) | [06](06-apple-developer.md#الحالة-في-2026-12-01) |
 | 2026-11-26 و 2026-11-29 | 02:25 (الثاني) | Google Play | بريدان من Play Console: «تم قبول الدعوة» و «Invitation accepted». يعني أن شخصاً قبل دعوة للانضمام لحساب Play Console. يُراجع من Play Console ← Users and permissions أنه شخص معروف | [05](05-google-play-console.md) |
 
 ## ما لم يحدث بعد
