@@ -493,6 +493,20 @@ Khalid Alfouzan
 MADAR ALTAMKEEN COMPANY
 ```
 
+### اسم الشركة في App Store (خطة 2026-12-08)
+
+في App Store اسمان:
+
+| الاسم | أين يظهر | من أين يأتي | يتغيّر؟ |
+|---|---|---|---|
+| **Seller** (البائع) | صفحة التطبيق ← Information ← Seller | الاسم القانوني من D-U-N-S: `MADAR ALTAMKEEN COMPANY`. لا نختاره | فقط بطلب إلى Apple مع مستندات، ويتغير في كل التطبيقات |
+| **Developer name** (اسم المطوّر) | تحت اسم التطبيق | نكتبه في خانة **Company Name** عند إضافة **أول تطبيق** في App Store Connect. إذا تُرك يُستخدم الاسم القانوني | **لا يتغيّر بعد ذلك** |
+
+**القرار:** نكتب `Madar alTamkeen`، وهو نفس اسم المطوّر في Google Play وبنفس كتابة السجل التجاري الإنجليزي. يُراجع الإملاء قبل الضغط على Create، لأنه لا يُعدَّل لاحقاً.
+
+- Apple لا تقبل الأسماء التجارية في **التسجيل**، والكيان دائماً الاسم القانوني. اسم المطوّر للمنظمات فقط، ويُقبل إذا كان اسماً تجارياً مسجّلاً.
+- المصادر: [Enrollment](https://developer.apple.com/support/enrollment/)، و [Set your developer name](https://developer.apple.com/help/app-store-connect/create-an-app-record/set-your-developer-name)، و [Updating your account information](https://developer.apple.com/help/account/membership/updating-your-account-information).
+
 ## الخطوات القادمة بالترتيب (حالة 2026-11-24)
 
 1. **انتظار تحقق Apple** من صلاحية خالد في الطلب **W25Z4X84PN**، ورد الدعم على **Case 103023331470**. المتابعة من بريد `info@tmkeen.com.sa` ومن https://developer.apple.com/account.
