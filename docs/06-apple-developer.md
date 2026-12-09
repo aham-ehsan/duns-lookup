@@ -521,6 +521,19 @@ Khalid Alfouzan
 MADAR ALTAMKEEN COMPANY
 ```
 
+### بحث عن حلول أخرى (2026-12-09)
+
+بعد أن تعطّل الهاتف، والرسائل السابقة (2026-11-24 و 2026-11-28) لم يأتِ عليها إلا تأكيد استلام آلي، بحثنا في منتديات Apple وأدلة المطوّرين:
+
+- **لا يوجد طريق رسمي للتسريع.** في 2026 كثير من المنظمات تنتظر **2 إلى 7 أسابيع** وأكثر بعد المستندات. أحد الأدلة ينصح بالتصعيد بعد **4 أسابيع**. نحن عند 8 أيام عمل.
+- **موظفو الهاتف خط أول** ولا يغيّرون شيئاً في الطلب. الحل الوحيد المُبلَّغ عنه في المنتدى جاء **بالبريد** بعد رسالتين للدعم: «We've reviewed your enrollment and have resolved the issue... You should receive an email shortly with next steps».
+- **لا يُفعل:** إعادة التسجيل، أو إلغاء الطلب والتسجيل من تطبيق Apple Developer (أحدهم جرّبه فأُغلقت حالاته)، أو حساب Apple جديد، أو دفع أي مبلغ.
+- **سؤال إضافي للدعم:** المنطقة في سجل D-U-N-S **Ash Sharqiyah**، والسجل التجاري يقول بريدة، **القصيم**. نسأل هل هذا الاختلاف يؤخر التحقق.
+
+**ساعات الهاتف:** صفحة https://developer.apple.com/contact/phone/ فيها صف «Other» في جدول أوروبا: **Mon-Fri, 08:00–17:00 GMT**، أي **11:00–20:00 بتوقيت الرياض، من الإثنين إلى الجمعة**. لا يوجد رقم للاتصال المباشر، فالمكالمة تُطلب من صفحة الحالة. وحتى داخل الساعات قد يتوقف الهاتف بسبب الضغط («high call volumes»)، فتُعاد المحاولة كل ساعة أو ساعتين.
+
+المصادر: [Forum 822540](https://developer.apple.com/forums/thread/822540)، و [Forum 813862](https://developer.apple.com/forums/thread/813862)، و [Lance guide](https://www.lance.app/guides/apple-developer-enrollment)، و [Devoria](https://devoria.fr/en/blog/apple-developer-enrollment-pending).
+
 ### اسم الشركة في App Store (خطة 2026-12-08)
 
 في App Store اسمان:
