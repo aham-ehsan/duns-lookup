@@ -474,6 +474,32 @@ MADAR ALTAMKEEN COMPANY
 
 **نتيجة الفحص (2026-12-08):** (1) المجموعة: Conversations و Pending فارغان، فلم تُرسل Apple أي بريد لبدر. (2) الجوال 560509111: **لا مكالمة من Apple**. إذن لا شيء من جهتنا يعطّل الطلب، وهو في طابور Apple. **القرار:** لا اتصال يومي. الاتصال القادم **الأربعاء 2026-12-09 بعد 11:00** بطلب مختلف: هل ينقص شيء منّا؟ وهل يمكن رفع الحالة (escalate) لفريق التسجيل؟
 
+**محاولة الاتصال (2026-12-09):** بعد 10:21 أعطى نموذج المكالمة خطأ «There was a problem processing your request». وفي 11:33 صارت صفحة الحالة تعرض في خانة Call: «**Phone support is currently unavailable.** Due to high call volumes, phone support is temporarily unavailable». خانة **Email** («Ask a question and we'll reply by email») متاحة، وهي داخل نفس الحالة 103023331470 ولا تفتح حالة جديدة. **القرار:** إرسال المتابعة بالبريد من الحالة، والاتصال لاحقاً إذا عاد الهاتف.
+
+نص الرسالة:
+
+```text
+Subject: Follow-up: Enrollment M5QLJCC34R - documents submitted November 29
+
+Hello,
+
+I am following up on our organization enrollment.
+
+Enrollment ID: M5QLJCC34R
+Organization: MADAR ALTAMKEEN COMPANY (D-U-N-S 986473058)
+Case ID: 103023331470
+
+We uploaded the documents you requested on November 29, 2026, and received your confirmation the same day. On December 3, your phone support team told us the enrollment is in the queue. It has now been eight business days since we sent the documents.
+
+Could you please check whether anything is still needed from our side? If nothing is missing, we would appreciate it if this case could be escalated to the enrollment team so the verification can be completed.
+
+We tried to request a call today, but phone support is temporarily unavailable.
+
+Thank you,
+Khalid Alfouzan
+MADAR ALTAMKEEN COMPANY
+```
+
 **ساعات الاتصال:** الاتصال كان غير متاح 2026-12-01 الساعة 08:51، ومتاحاً 2026-12-03 بعد 11:00. هذا يؤكد تقدير **11:00–20:00 بتوقيت الرياض، من الإثنين إلى الجمعة**.
 
 **تحديث الحالة 103023331470 بالطلب الجديد (✅ أُرسل 2026-11-28، بعد إرسال الطلب الجديد):** أُرسل من https://developer.apple.com/contact/case/103023331470/solution/select ← **Email** ← صفحة «Send us a message» (الاسم Khalid Alfouzan، والحساب `info@tmkeen.com.sa`) ← الرسالة أدناه ← إرسال. النتيجة: «**Thanks for contacting us.** We'll review your message and get back to you as soon as possible.» على نفس Case ID 103023331470. الحالة المفتوحة تسأل عن الطلب الأول المسحوب، فتُحدَّث **برسالة واحدة على نفس الحالة**، وليس بحالة جديدة. تُرسل من صفحة الحالة ← **Email**، أو بالرد على بريد «Thanks for submitting your support request» (2026-11-24) في `info@`. Apple لا تعمل السبت والأحد، فالرد يُتوقع من يوم الإثنين. السطر «as we are preparing to publish our app» يُكتب فقط إذا كان صحيحاً.
