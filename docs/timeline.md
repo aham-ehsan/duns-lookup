@@ -124,6 +124,7 @@
 | 2026-12-14 | 11:26 | Google Workspace | فحص مجموعة bader@ من Admin Console: Direct member = 1 (info@)، «Anyone can post content»، «Allow external members: Yes». في groups.google.com: Conversations / Approved فارغة («No conversations yet»). bader@ مجموعة وليست صندوق بريد، فرسائلها تصل إلى info@ مباشرة | [06](06-apple-developer.md) |
 | 2026-12-14 | بعد 11:26 | Apple | محاولة ثانية لطلب المكالمة: «Due to high call volumes, phone support is temporarily unavailable». القرار: إرسال رسالة المتابعة مرة واحدة من خيار Email في صفحة الحالة 103023331470 إن لم تكن أُرسلت في 2026-12-09، والاستمرار في محاولة المكالمة حتى 20:00 | [06](06-apple-developer.md#بحث-عن-حلول-أخرى-2026-12-09) |
 | 2026-12-14 | | Apple | صفحة الحساب ما زالت «Your enrollment is being processed... M5QLJCC34R» و «MADAR ALTAMKEEN COMPANY (Pending)». 11 يوم عمل منذ رفع المستندات | [06](06-apple-developer.md) |
+| 2026-12-15 | قبل 16:36 | Apple | (الثلاثاء) صفحة الحالة: «Phone support is currently unavailable. Due to high call volumes...»، وخيار Email متاح. القرار: إرسال رسالة المتابعة المحدّثة الآن من Email، مرة واحدة. تصحيح: رسائل هذا النموذج لا تظهر في مجلد Sent | [06](06-apple-developer.md#مكالمة-الدعم-2026-12-03) |
 | 2026-11-26 و 2026-11-29 | 02:25 (الثاني) | Google Play | بريدان من Play Console: «تم قبول الدعوة» و «Invitation accepted». يعني أن شخصاً قبل دعوة للانضمام لحساب Play Console. يُراجع من Play Console ← Users and permissions أنه شخص معروف | [05](05-google-play-console.md) |
 
 ## ما لم يحدث بعد

@@ -500,6 +500,30 @@ Khalid Alfouzan
 MADAR ALTAMKEEN COMPANY
 ```
 
+**رسالة المتابعة المحدّثة (2026-12-15):** الهاتف غير متاح في 2026-12-14 و2026-12-15 («Due to high call volumes»). تُرسل هذه الرسالة **مرة واحدة** من صفحة الحالة ← **Email** ← «Send us a message». تحل محل نص 2026-12-09. الرسائل المرسلة من هذا النموذج **لا تظهر في مجلد Sent** في Gmail، ودليل الإرسال هو شاشة «Thanks for contacting us». الحالة: لم يُؤكَّد الإرسال بعد.
+
+```text
+Hello,
+
+I am following up on our organization enrollment.
+
+Enrollment ID: M5QLJCC34R
+Organization: MADAR ALTAMKEEN COMPANY (D-U-N-S 986473058)
+Case ID: 103023331470
+
+We uploaded the documents you requested on November 29, 2026, and received your confirmation the same day. On December 3, your phone support team told us the enrollment is in the queue. It has now been 12 business days since we sent the documents.
+
+Could you please check whether anything is still needed from our side? Our D-U-N-S record lists the region as Ash Sharqiyah, while our commercial registration is in Buraidah, Al Qassim. Please let us know if this affects the verification.
+
+If nothing is missing, could you please escalate this case to the enrollment team so the verification can be completed?
+
+We missed your call on December 9, and phone support has been unavailable when we tried again on December 14 and 15.
+
+Thank you,
+Khalid Alfouzan
+MADAR ALTAMKEEN COMPANY
+```
+
 **ساعات الاتصال:** الاتصال كان غير متاح 2026-12-01 الساعة 08:51، ومتاحاً 2026-12-03 بعد 11:00. هذا يؤكد تقدير **11:00–20:00 بتوقيت الرياض، من الإثنين إلى الجمعة**.
 
 **تحديث الحالة 103023331470 بالطلب الجديد (✅ أُرسل 2026-11-28، بعد إرسال الطلب الجديد):** أُرسل من https://developer.apple.com/contact/case/103023331470/solution/select ← **Email** ← صفحة «Send us a message» (الاسم Khalid Alfouzan، والحساب `info@tmkeen.com.sa`) ← الرسالة أدناه ← إرسال. النتيجة: «**Thanks for contacting us.** We'll review your message and get back to you as soon as possible.» على نفس Case ID 103023331470. الحالة المفتوحة تسأل عن الطلب الأول المسحوب، فتُحدَّث **برسالة واحدة على نفس الحالة**، وليس بحالة جديدة. تُرسل من صفحة الحالة ← **Email**، أو بالرد على بريد «Thanks for submitting your support request» (2026-11-24) في `info@`. Apple لا تعمل السبت والأحد، فالرد يُتوقع من يوم الإثنين. السطر «as we are preparing to publish our app» يُكتب فقط إذا كان صحيحاً.
