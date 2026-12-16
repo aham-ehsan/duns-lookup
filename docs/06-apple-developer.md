@@ -610,7 +610,7 @@ MADAR ALTAMKEEN COMPANY
 2. **خالد يقرأ الاتفاقية ويوافق بنفسه**، لأنه صاحب الطلب والمفوّض بالتوقيع. مربع الموافقة يؤكد القراءة والالتزام بالاتفاقية وبلوغ السن القانونية.
 3. **Continue** ثم صفحة الدفع (99 دولاراً سنوياً). لا تُكتب بيانات البطاقة في الريبو.
 
-**✅ تمت الموافقة (2026-12-16، بين 11:20 و11:21):** ضُغط Continue وفُتحت صفحة الدفع. النسخة **LYL262، October 29, 2026** (132 صفحة): [agreements/apple-developer-program-license-agreement-LYL262.pdf](agreements/apple-developer-program-license-agreement-LYL262.pdf).
+**✅ تمت الموافقة (2026-12-16، 11:20):** ضُغط Continue، ووصل بريد «Agreement signed: Apple Developer Program License Agreement» من developer@email.apple.com، وفُتحت صفحة الدفع. النسخة **LYL262، October 29, 2026** (132 صفحة): [agreements/apple-developer-program-license-agreement-LYL262.pdf](agreements/apple-developer-program-license-agreement-LYL262.pdf).
 
 | البند | المعنى |
 |---|---|
