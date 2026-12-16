@@ -700,7 +700,7 @@ MADAR ALTAMKEEN COMPANY
 |---|---|---|
 | Platforms | iOS | |
 | Company Name | `Madar alTamkeen` | ⚠️ **لا يتغيّر لاحقاً** |
-| Name | `همة` أو اسم أطول إذا كان محجوزاً | 30 حرفاً، ويجب أن يكون غير مستخدم في App Store |
+| Name | `همة - الإحسان` | نفس الاسم في Google Play (قرار 2026-12-16). الحد 30 حرفاً، ويجب أن يكون غير مستخدم في App Store |
 | Primary Language | Arabic | |
 | Bundle ID | `sa.org.alehsan.employee` | يُسجَّل أولاً في Certificates, Identifiers & Profiles ← Identifiers ← App IDs ← Explicit. نفس معرّف Android |
 | SKU | `himma-employee-ios` | رمز داخلي لا يظهر للمستخدم |
