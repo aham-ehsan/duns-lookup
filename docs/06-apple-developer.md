@@ -602,6 +602,14 @@ Khalid Alfouzan
 MADAR ALTAMKEEN COMPANY
 ```
 
+### 📜 اتفاقية Apple Developer Program License Agreement (2026-12-16، قبل 11:20)
+
+بعد «Verification Successful» فُتحت صفحة **Review and Accept** على https://developer.apple.com/enroll/agree: «This is a legal agreement between your organization and Apple». الحالة: **لم تُقبل بعد**.
+
+1. **Download PDF** وحفظ النسخة في `docs/agreements/` قبل الموافقة.
+2. **خالد يقرأ الاتفاقية ويوافق بنفسه**، لأنه صاحب الطلب والمفوّض بالتوقيع. مربع الموافقة يؤكد القراءة والالتزام بالاتفاقية وبلوغ السن القانونية.
+3. **Continue** ثم صفحة الدفع (99 دولاراً سنوياً). لا تُكتب بيانات البطاقة في الريبو.
+
 ### بحث عن حلول أخرى (2026-12-09)
 
 بعد أن تعطّل الهاتف، والرسائل السابقة (2026-11-24 و 2026-11-28) لم يأتِ عليها إلا تأكيد استلام آلي، بحثنا في منتديات Apple وأدلة المطوّرين:
