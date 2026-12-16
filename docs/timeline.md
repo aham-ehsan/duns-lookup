@@ -130,6 +130,7 @@
 | 2026-12-16 | بعد 11:10 | Apple | صفحة الحساب تغيّرت من «being processed» إلى «**We emailed your verification contact.** To continue your enrollment, your verification contact must complete the form we emailed them». هذا يؤكد أن بريد Apple حقيقي، وأن النموذج أُرسل إلى bader@ | [06](06-apple-developer.md#-apple-تنتظر-نموذج-التحقق-من-بدر-2026-12-16-قبل-1110) |
 | 2026-12-16 | بعد 11:10 | Apple | ✅ وُجد بريد النموذج الموجّه لبدر **في Spam** في info@ بالبحث in:anywhere to:bader@tmkeen.com.sa. فيه رابط «form on the Apple Developer website» ورمز تحقق لمرة واحدة (لا يُحفظ هنا). الخطوة: Report not spam، ثم تحويله لبدر ليعبّئ النموذج بنفسه | [06](06-apple-developer.md#-apple-تنتظر-نموذج-التحقق-من-بدر-2026-12-16-قبل-1110) |
 | 2026-12-16 | بعد 11:10 | Apple | فُتح نموذج التحقق ووُثّقت خاناته وقيمها. لم يُرسل بعد، بانتظار أن يجيب بدر ويرسله بنفسه | [06](06-apple-developer.md#-apple-تنتظر-نموذج-التحقق-من-بدر-2026-12-16-قبل-1110) |
+| 2026-12-16 | قبل 11:19 | Apple | ✅ أُرسل نموذج التحقق من صلاحية التوقيع. النتيجة: «**Verification Successful.** Thank you for your submission.» الخطوة: انتظار بريد Apple بإكمال التسجيل والدفع (99 دولاراً)، مع فحص Spam | [06](06-apple-developer.md#-apple-تنتظر-نموذج-التحقق-من-بدر-2026-12-16-قبل-1110) |
 | 2026-11-26 و 2026-11-29 | 02:25 (الثاني) | Google Play | بريدان من Play Console: «تم قبول الدعوة» و «Invitation accepted». يعني أن شخصاً قبل دعوة للانضمام لحساب Play Console. يُراجع من Play Console ← Users and permissions أنه شخص معروف | [05](05-google-play-console.md) |
 
 ## ما لم يحدث بعد
