@@ -143,6 +143,7 @@
 | جوال الحساب | أُدخل +966560509111 عند الإنشاء، ورسائل Apple لم تصل إليه وقتها. الأرقام الموثوقة الفعلية تُراجع من الـ iPhone: تسجيل الدخول والأمان |
 | ✅ تاريخ الميلاد | **صُحّح 2026-11-29** ليطابق سطر DOB الميلادي في الهوية الوطنية. كان لا يطابقها منذ إنشاء الحساب. التعديل من الـ iPhone: الإعدادات ← الاسم ← المعلومات الشخصية ← تاريخ الميلاد (التاريخ لا يُكتب هنا) |
 | Apple Developer Agreement | نسخة LYL207، تمت الموافقة عليها 2026-11-23 قبل 11:07، والنص في [agreements/apple-developer-agreement-LYL207.md](agreements/apple-developer-agreement-LYL207.md) |
+| Apple Developer Program License Agreement | نسخة LYL262 (October 29, 2026)، تمت الموافقة عليها 2026-12-16 قبل 11:21، والنص في [agreements/apple-developer-program-license-agreement-LYL262.pdf](agreements/apple-developer-program-license-agreement-LYL262.pdf) |
 | طلب البرنامج (الحالي) | Enrollment ID **M5QLJCC34R**، أُرسل **2026-11-28** بعد 12:55 من المتصفح، كـ **Company / Organization**، والموقع يعمل |
 | طلب البرنامج (الأول، سُحب) | Enrollment ID W25Z4X84PN، أُرسل 2026-11-23 قبل 11:57، و**سحبته Apple في نفس اليوم** لأن الموقع لم يكن يفتح |
 | بيانات المنظمة عند Apple | MADAR ALTAMKEEN COMPANY، D-U-N-S 986473058، Building Number 7481,Ayesha Bint Abi Bakr Street, Buraidah 52363. **بريد تأكيد Apple يعرض المنطقة Ash Sharqiyah** من D&B |

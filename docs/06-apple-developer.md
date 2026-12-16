@@ -604,11 +604,31 @@ MADAR ALTAMKEEN COMPANY
 
 ### 📜 اتفاقية Apple Developer Program License Agreement (2026-12-16، قبل 11:20)
 
-بعد «Verification Successful» فُتحت صفحة **Review and Accept** على https://developer.apple.com/enroll/agree: «This is a legal agreement between your organization and Apple». الحالة: **لم تُقبل بعد**.
+بعد «Verification Successful» فُتحت صفحة **Review and Accept** على https://developer.apple.com/enroll/agree: «This is a legal agreement between your organization and Apple». الخطوات:
 
 1. **Download PDF** وحفظ النسخة في `docs/agreements/` قبل الموافقة.
 2. **خالد يقرأ الاتفاقية ويوافق بنفسه**، لأنه صاحب الطلب والمفوّض بالتوقيع. مربع الموافقة يؤكد القراءة والالتزام بالاتفاقية وبلوغ السن القانونية.
 3. **Continue** ثم صفحة الدفع (99 دولاراً سنوياً). لا تُكتب بيانات البطاقة في الريبو.
+
+**✅ تمت الموافقة (2026-12-16، بين 11:20 و11:21):** ضُغط Continue وفُتحت صفحة الدفع. النسخة **LYL262، October 29, 2026** (132 صفحة): [agreements/apple-developer-program-license-agreement-LYL262.pdf](agreements/apple-developer-program-license-agreement-LYL262.pdf).
+
+| البند | المعنى |
+|---|---|
+| 3.1 | الموافق مفوّض بإلزام الشركة، والبيانات المقدّمة لـ Apple صحيحة ومحدّثة، ويُرد على أسئلة Apple بسرعة. الشركة مسؤولة عن كل مطوّريها |
+| 3.3 (الخصوصية) | سياسة خصوصية في التطبيق أو App Store أو الموقع |
+| 4 | Apple تغيّر الشروط في أي وقت، ويلزم قبول النسخة الجديدة للاستمرار |
+| 8 | الرسوم سنوية و**غير مستردة**، والضرائب على الشركة. التجديد التلقائي اختياري |
+| 11 | المدة سنة من تاريخ التفعيل. لأي طرف الإنهاء بإشعار 30 يوماً، ولـ Apple الإنهاء عند المخالفة أو التضليل |
+| 13 و14.10 | حد مسؤولية Apple هو 50 دولاراً، والقانون قانون California |
+| Schedule 1 / 2 | التطبيقات المجانية مشمولة. البيع أو الاشتراكات المدفوعة يحتاج اتفاقية منفصلة (Schedule 2) |
+
+### 💳 صفحة الدفع (2026-12-16، 11:21)
+
+https://developer.apple.com/enroll/purchase، «**Complete your purchase**»: Membership Type = Apple Developer Program، و Enrollment ID = M5QLJCC34R، و Cost = **US$99**، و Duration = 1 year. بعد الدفع يصل «purchase acknowledgement» و «membership confirmation email».
+
+- الزر الصحيح: **Continue to payment** (الأزرق).
+- ⚠️ **لا يُضغط Withdraw enrollment** (الأحمر): يسحب الطلب.
+- لا تُكتب بيانات البطاقة في الريبو.
 
 ### بحث عن حلول أخرى (2026-12-09)
 

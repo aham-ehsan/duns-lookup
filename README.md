@@ -331,7 +331,7 @@ Board Member, MADAR ALTAMKEEN COMPANY
 
 - ✅ **حساب Apple للشركة** باسم Khalid Alfouzan وإيميل `info@tmkeen.com.sa`، أُنشئ 2026-11-22 رغم رسالة «Your account cannot be created at this time»، فلا يُنشأ حساب آخر.
 - ❌ **الطلب الأول** (2026-11-23، Enrollment ID **W25Z4X84PN**) قبلت فيه Apple الكيان القانوني من D&B، ثم **سحبته** لأن الموقع لم يكن يفتح.
-- ⏳ **الطلب الجديد** (2026-11-28، Enrollment ID **M5QLJCC34R**): المستندات رُفعت 2026-11-29، ومكالمة الدعم 2026-12-03 أكّدت أنه **في الطابور**. **2026-12-16: أُرسل نموذج التحقق من صلاحية التوقيع («Verification Successful»)، وبانتظار بريد إكمال التسجيل والدفع.** بانتظار تحقق Apple من المستندات وصلاحية التوقيع (المرجع بدر العبدالمنعم)، والحالة Case 103023331470. الرسوم 99 دولاراً سنوياً، وتُدفع بعد موافقة Apple فقط.
+- ⏳ **الطلب الجديد** (2026-11-28، Enrollment ID **M5QLJCC34R**): المستندات رُفعت 2026-11-29، ومكالمة الدعم 2026-12-03 أكّدت أنه **في الطابور**. **2026-12-16: أُرسل نموذج التحقق من صلاحية التوقيع («Verification Successful»)، ثم قُبلت الاتفاقية LYL262، والطلب الآن في صفحة الدفع (99 دولاراً).** بانتظار تحقق Apple من المستندات وصلاحية التوقيع (المرجع بدر العبدالمنعم)، والحالة Case 103023331470. الرسوم 99 دولاراً سنوياً، وتُدفع بعد موافقة Apple فقط.
 - ⏳ مطلوب: انتظار مراجعة Apple للمستندات (رُفعت 2026-11-29) ثم الدفع، وتصحيح المنطقة في D&B إلى Al Qassim. (✅ الموقع يعمل منذ 2026-11-28، و✅ تاريخ الميلاد صُحّح 2026-11-29.)
 
 **الدليل الكامل: [docs/06-apple-developer.md](docs/06-apple-developer.md)**
@@ -350,6 +350,7 @@ Board Member, MADAR ALTAMKEEN COMPANY
 | `docs/` | مراجع الخطوات بالتفصيل، والمشاكل وحلولها |
 | `docs/timeline.md` | السجل الزمني الكامل: كل عملية بتاريخها ووقتها بتوقيت الرياض |
 | `docs/agreements/apple-developer-agreement-LYL207.md` | نص Apple Developer Agreement الذي وافق عليه حساب الشركة في 2026-11-23 |
+| `docs/agreements/apple-developer-program-license-agreement-LYL262.pdf` | اتفاقية البرنامج المدفوع التي وافق عليها حساب الشركة في 2026-12-16 |
 | `documents/Madar-alTamkeen-CR-Details-English.pdf` | بيانات السجل بالإنجليزي، نسخة 4 (2026-11-15) |
 | `documents/Madar-alTamkeen-CR-Details-Arabic.pdf` | بيانات السجل بالعربي، نسخة 4 (2026-11-15) |
 | `documents/Madar-alTamkeen-CR-Certificate-Arabic.pdf` | شهادة السجل التجاري (وزارة التجارة) |

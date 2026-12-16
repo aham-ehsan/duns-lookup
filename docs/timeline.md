@@ -132,6 +132,7 @@
 | 2026-12-16 | بعد 11:10 | Apple | فُتح نموذج التحقق ووُثّقت خاناته وقيمها. لم يُرسل بعد، بانتظار أن يجيب بدر ويرسله بنفسه | [06](06-apple-developer.md#-apple-تنتظر-نموذج-التحقق-من-بدر-2026-12-16-قبل-1110) |
 | 2026-12-16 | قبل 11:19 | Apple | ✅ أُرسل نموذج التحقق من صلاحية التوقيع. النتيجة: «**Verification Successful.** Thank you for your submission.» الخطوة: انتظار بريد Apple بإكمال التسجيل والدفع (99 دولاراً)، مع فحص Spam | [06](06-apple-developer.md#-apple-تنتظر-نموذج-التحقق-من-بدر-2026-12-16-قبل-1110) |
 | 2026-12-16 | قبل 11:20 | Apple | 🎉 فُتحت صفحة «**Review and Accept**. This is a legal agreement between your organization and Apple» (developer.apple.com/enroll/agree)، أي أن التحقق اكتمل وانتقل الطلب إلى اتفاقية Apple Developer Program License Agreement. لم تُقبل بعد. الخطوة: تنزيل PDF، ثم يقرأها خالد ويوافق بنفسه، ثم الدفع | [06](06-apple-developer.md) |
+| 2026-12-16 | 11:21 | Apple | ✅ تمت الموافقة على Apple Developer Program License Agreement (LYL262، October 29, 2026) وحُفظت نسخة PDF في docs/agreements/. فُتحت صفحة «Complete your purchase»: US$99 لسنة، Enrollment ID M5QLJCC34R. الخطوة: Continue to payment، وليس Withdraw enrollment | [06](06-apple-developer.md#-صفحة-الدفع-2026-12-16-1121) |
 | 2026-11-26 و 2026-11-29 | 02:25 (الثاني) | Google Play | بريدان من Play Console: «تم قبول الدعوة» و «Invitation accepted». يعني أن شخصاً قبل دعوة للانضمام لحساب Play Console. يُراجع من Play Console ← Users and permissions أنه شخص معروف | [05](05-google-play-console.md) |
 
 ## ما لم يحدث بعد
