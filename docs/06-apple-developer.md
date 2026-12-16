@@ -694,6 +694,20 @@ MADAR ALTAMKEEN COMPANY
 - الصور والمواد المرفوعة يجب أن تملك الشركة حقوقها.
 - البيانات صحيحة ومحدّثة، والقانون قانون California.
 
+**إنشاء أول تطبيق: نموذج New App (2026-12-16):** الخطة (لم يُضغط Create بعد). التطبيق حسب مشروع الجوال: **همة**، تطبيق موظفي جمعية الإحسان.
+
+| الخانة | القيمة | ملاحظة |
+|---|---|---|
+| Platforms | iOS | |
+| Company Name | `Madar alTamkeen` | ⚠️ **لا يتغيّر لاحقاً** |
+| Name | `همة` أو اسم أطول إذا كان محجوزاً | 30 حرفاً، ويجب أن يكون غير مستخدم في App Store |
+| Primary Language | Arabic | |
+| Bundle ID | `sa.org.alehsan.employee` | يُسجَّل أولاً في Certificates, Identifiers & Profiles ← Identifiers ← App IDs ← Explicit. نفس معرّف Android |
+| SKU | `himma-employee-ios` | رمز داخلي لا يظهر للمستخدم |
+| User Access | Full Access | |
+
+**قبل الإرسال للمراجعة:** التطبيق لموظفي جهة واحدة، وقد ترفضه Apple في المتجر العام (Guideline 3.2). البديلان: Custom App عبر Apple Business Manager، أو Unlisted App Distribution. ويُجهَّز خطاب من جمعية الإحسان يأذن لمدار التمكين بنشر التطبيق.
+
 ### بحث عن حلول أخرى (2026-12-09)
 
 بعد أن تعطّل الهاتف، والرسائل السابقة (2026-11-24 و 2026-11-28) لم يأتِ عليها إلا تأكيد استلام آلي، بحثنا في منتديات Apple وأدلة المطوّرين:
