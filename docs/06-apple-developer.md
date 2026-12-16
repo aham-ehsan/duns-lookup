@@ -688,6 +688,12 @@ MADAR ALTAMKEEN COMPANY
 3. عند إضافة أول تطبيق: Company Name = `Madar alTamkeen` (لا يتغيّر لاحقاً).
 4. صفحة سياسة الخصوصية على الموقع.
 
+**شروط App Store Connect (V100، 04 June 2018):** تظهر عند أول دخول، والنسخة في [agreements/app-store-connect-terms-V100.pdf](agreements/app-store-connect-terms-V100.pdf). الحالة: لم تُقبل بعد (2026-12-16).
+
+- **الحساب شخصي:** «You may not reveal your Account information to anyone else, allow anyone else to use your Account, or use anyone else's Account». لذلك خالد يوافق من حسابه، ثم يدعو الفريق من Users and Access.
+- الصور والمواد المرفوعة يجب أن تملك الشركة حقوقها.
+- البيانات صحيحة ومحدّثة، والقانون قانون California.
+
 ### بحث عن حلول أخرى (2026-12-09)
 
 بعد أن تعطّل الهاتف، والرسائل السابقة (2026-11-24 و 2026-11-28) لم يأتِ عليها إلا تأكيد استلام آلي، بحثنا في منتديات Apple وأدلة المطوّرين:

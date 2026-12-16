@@ -351,6 +351,7 @@ Board Member, MADAR ALTAMKEEN COMPANY
 | `docs/timeline.md` | السجل الزمني الكامل: كل عملية بتاريخها ووقتها بتوقيت الرياض |
 | `docs/agreements/apple-developer-agreement-LYL207.md` | نص Apple Developer Agreement الذي وافق عليه حساب الشركة في 2026-11-23 |
 | `docs/agreements/apple-developer-program-license-agreement-LYL262.pdf` | اتفاقية البرنامج المدفوع التي وافق عليها حساب الشركة في 2026-12-16 |
+| `docs/agreements/app-store-connect-terms-V100.pdf` | شروط App Store Connect (2026-12-16) |
 | `documents/Madar-alTamkeen-CR-Details-English.pdf` | بيانات السجل بالإنجليزي، نسخة 4 (2026-11-15) |
 | `documents/Madar-alTamkeen-CR-Details-Arabic.pdf` | بيانات السجل بالعربي، نسخة 4 (2026-11-15) |
 | `documents/Madar-alTamkeen-CR-Certificate-Arabic.pdf` | شهادة السجل التجاري (وزارة التجارة) |
