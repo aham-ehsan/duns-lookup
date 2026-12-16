@@ -143,6 +143,7 @@
 | 2026-12-16 | بعد 12:17 | Apple | أول دخول إلى appstoreconnect.apple.com: صفحة **Terms Of Service** (V100، 04 June 2018)، وحُفظت نسخة PDF في docs/agreements/. لم تُقبل بعد، ويوافق عليها خالد. بند مهم: لا يُسمح لأحد باستخدام حساب غيره، فيُضاف المطوّر ومدير التقنية بحساباتهم | [06](06-apple-developer.md#-تفعّلت-العضوية-2026-12-16-1217) |
 | 2026-12-16 | 12:24 | Apple | فُتح نموذج **New App** في App Store Connect. القيم المقترحة: Company Name = Madar alTamkeen (دائم)، Bundle ID = sa.org.alehsan.employee (يُسجَّل أولاً)، Primary Language = Arabic. لم يُضغط Create بعد. المطوّر يكمل الباقي بحسابه | [06](06-apple-developer.md#-تفعّلت-العضوية-2026-12-16-1217) |
 | 2026-12-16 | بعد 12:24 | Apple | قرار: اسم التطبيق في App Store هو «همة - الإحسان»، نفس الاسم في Google Play | [06](06-apple-developer.md#-تفعّلت-العضوية-2026-12-16-1217) |
+| 2026-12-16 | بعد 12:24 | Apple | صفحة **Register an App ID**: Description = Himma Employee App، Bundle ID (Explicit) = sa.org.alehsan.employee، Capability = Push Notifications. ظهر **Team ID: LJM7U99D5D**. الخطوة: Continue ثم Register | [06](06-apple-developer.md#-تفعّلت-العضوية-2026-12-16-1217) |
 | 2026-11-26 و 2026-11-29 | 02:25 (الثاني) | Google Play | بريدان من Play Console: «تم قبول الدعوة» و «Invitation accepted». يعني أن شخصاً قبل دعوة للانضمام لحساب Play Console. يُراجع من Play Console ← Users and permissions أنه شخص معروف | [05](05-google-play-console.md) |
 
 ## ما لم يحدث بعد

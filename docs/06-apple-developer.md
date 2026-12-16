@@ -683,7 +683,7 @@ MADAR ALTAMKEEN COMPANY
 
 **الخطوات القادمة:**
 
-1. https://developer.apple.com/account ← **Membership details**: تسجيل **Team ID** وتاريخ التجديد.
+1. ✅ **Team ID:** `LJM7U99D5D` (ظهر في Certificates, Identifiers & Profiles). تاريخ التجديد يُسجَّل من https://developer.apple.com/account ← **Membership details**.
 2. https://appstoreconnect.apple.com ← **Users and Access**: إضافة مدير قسم التقنية (Admin) والمطوّر (App Manager)، كل واحد بحساب Apple الخاص به.
 3. عند إضافة أول تطبيق: Company Name = `Madar alTamkeen` (لا يتغيّر لاحقاً).
 4. صفحة سياسة الخصوصية على الموقع.
@@ -702,7 +702,7 @@ MADAR ALTAMKEEN COMPANY
 | Company Name | `Madar alTamkeen` | ⚠️ **لا يتغيّر لاحقاً** |
 | Name | `همة - الإحسان` | نفس الاسم في Google Play (قرار 2026-12-16). الحد 30 حرفاً، ويجب أن يكون غير مستخدم في App Store |
 | Primary Language | Arabic | |
-| Bundle ID | `sa.org.alehsan.employee` | يُسجَّل أولاً في Certificates, Identifiers & Profiles ← Identifiers ← App IDs ← Explicit. نفس معرّف Android |
+| Bundle ID | `sa.org.alehsan.employee` | يُسجَّل أولاً في Certificates, Identifiers & Profiles ← Identifiers ← App IDs ← App ← Explicit، Description = `Himma Employee App`، و Capabilities = **Push Notifications** فقط (بدون Broadcast Capability). نفس معرّف Android |
 | SKU | `himma-employee-ios` | رمز داخلي لا يظهر للمستخدم |
 | User Access | Full Access | |
 
