@@ -545,6 +545,42 @@ Khalid Alfouzan
 MADAR ALTAMKEEN COMPANY
 ```
 
+### 📩 Apple تنتظر نموذج التحقق من بدر (2026-12-16، قبل 11:10)
+
+وصل إلى `info@` بريد من The Apple Developer Relations Team:
+
+```text
+Hello Khalid,
+
+Your enrollment request is currently under review by Apple.
+
+To continue, the reference you provided for signature authority must complete the verification form. Please ask them to submit it as soon as possible.
+```
+
+**المعنى:** الطلب تحت المراجعة، ولن يكمل حتى يعبّئ **المرجع (بدر العبدالمنعم)** نموذج التحقق من صلاحية خالد. البريد لا يذكر أي مستندات ناقصة ولا اختلاف المنطقة.
+
+**الخطوات:**
+
+1. البحث عن بريد النموذج الموجّه لبدر: في `info@` بالبحث `in:anywhere to:bader@tmkeen.com.sa` ثم `in:anywhere from:apple.com`، وفي أرشيف المجموعة (Approved و Pending).
+2. تحويله إلى بدر. **بدر يفتح النموذج ويعبّئه ويرسله بنفسه**، ولا يعبّئه خالد أو غيره نيابة عنه.
+3. إذا لم يوجد البريد: طلب إعادة إرسال النموذج من الحالة 103023331470 (Call أو Email).
+
+```text
+Hello,
+
+We received your email saying that our reference for signature authority must complete the verification form. Our reference, Bader Alabdulmunim (bader@tmkeen.com.sa), cannot find the email with the form.
+
+Could you please resend the verification form to bader@tmkeen.com.sa?
+
+Enrollment ID: M5QLJCC34R
+Organization: MADAR ALTAMKEEN COMPANY (D-U-N-S 986473058)
+Case ID: 103023331470
+
+Thank you,
+Khalid Alfouzan
+MADAR ALTAMKEEN COMPANY
+```
+
 ### بحث عن حلول أخرى (2026-12-09)
 
 بعد أن تعطّل الهاتف، والرسائل السابقة (2026-11-24 و 2026-11-28) لم يأتِ عليها إلا تأكيد استلام آلي، بحثنا في منتديات Apple وأدلة المطوّرين:
