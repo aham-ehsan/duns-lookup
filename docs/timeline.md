@@ -145,6 +145,7 @@
 | 2026-12-16 | بعد 12:24 | Apple | قرار: اسم التطبيق في App Store هو «همة - الإحسان»، نفس الاسم في Google Play | [06](06-apple-developer.md#-تفعّلت-العضوية-2026-12-16-1217) |
 | 2026-12-16 | بعد 12:24 | Apple | صفحة **Register an App ID**: Description = Himma Employee App، Bundle ID (Explicit) = sa.org.alehsan.employee، Capability = Push Notifications. ظهر **Team ID: LJM7U99D5D**. الخطوة: Continue ثم Register | [06](06-apple-developer.md#-تفعّلت-العضوية-2026-12-16-1217) |
 | 2026-12-16 | بعد 12:24 | Apple | ❌ خطأ عند Register: «An App ID with Identifier 'sa.org.alehsan.employee' is not available. Please enter a different string.» السبب من سجل الكود: المعرّف والاسم مسجّلان منذ 2026-10-23 في فريق Apple آخر (Barq Line، 3T4FD6L392) لتجربة TestFlight. الموصى به: معرّف جديد لـ iOS هو sa.org.alehsan.himma، وتحرير الاسم من الحساب الآخر | [06](06-apple-developer.md#-تفعّلت-العضوية-2026-12-16-1217) |
+| 2026-12-16 | بعد 12:24 | Apple و Firebase | قرار: معرّف iOS الجديد هو **sa.org.alehsan.himma**. في Firebase (مشروع snso-mobile) يُضاف **تطبيق iOS جديد** بهذا المعرّف، لأن معرّف التطبيق الموجود لا يُعدَّل. تطبيق Android لا يتغيّر | [06](06-apple-developer.md#-تفعّلت-العضوية-2026-12-16-1217) |
 | 2026-11-26 و 2026-11-29 | 02:25 (الثاني) | Google Play | بريدان من Play Console: «تم قبول الدعوة» و «Invitation accepted». يعني أن شخصاً قبل دعوة للانضمام لحساب Play Console. يُراجع من Play Console ← Users and permissions أنه شخص معروف | [05](05-google-play-console.md) |
 
 ## ما لم يحدث بعد

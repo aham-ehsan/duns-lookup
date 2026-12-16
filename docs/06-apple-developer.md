@@ -702,7 +702,7 @@ MADAR ALTAMKEEN COMPANY
 | Company Name | `Madar alTamkeen` | ⚠️ **لا يتغيّر لاحقاً** |
 | Name | `همة - الإحسان` | نفس الاسم في Google Play (قرار 2026-12-16). الحد 30 حرفاً، ويجب أن يكون غير مستخدم في App Store |
 | Primary Language | Arabic | |
-| Bundle ID | `sa.org.alehsan.employee` | يُسجَّل أولاً في Certificates, Identifiers & Profiles ← Identifiers ← App IDs ← App ← Explicit، Description = `Himma Employee App`، و Capabilities = **Push Notifications** فقط (بدون Broadcast Capability). نفس معرّف Android |
+| Bundle ID | `sa.org.alehsan.himma` (بدل `sa.org.alehsan.employee` المحجوز) | يُسجَّل أولاً في Certificates, Identifiers & Profiles ← Identifiers ← App IDs ← App ← Explicit، Description = `Himma Employee App`، و Capabilities = **Push Notifications** فقط (بدون Broadcast Capability). معرّف Android يبقى `sa.org.alehsan.employee` |
 | SKU | `himma-employee-ios` | رمز داخلي لا يظهر للمستخدم |
 | User Access | Full Access | |
 
