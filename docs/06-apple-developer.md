@@ -708,6 +708,20 @@ MADAR ALTAMKEEN COMPANY
 
 **قبل الإرسال للمراجعة:** التطبيق لموظفي جهة واحدة، وقد ترفضه Apple في المتجر العام (Guideline 3.2). البديلان: Custom App عبر Apple Business Manager، أو Unlisted App Distribution. ويُجهَّز خطاب من جمعية الإحسان يأذن لمدار التمكين بنشر التطبيق.
 
+**❌ Bundle ID محجوز (2026-12-16):** عند Register ظهر «An App ID with Identifier 'sa.org.alehsan.employee' is not available. Please enter a different string.»
+
+**السبب (من سجل كود التطبيق):** في 2026-10-23 جُهّز التطبيق لـ TestFlight على فريق Apple آخر (**Barq Line**، Team ID `3T4FD6L392`)، وأُنشئ له سجل في App Store Connect باسم «همة - الإحسان» (Apple ID `6826262189`). فالمعرّف **والاسم** محجوزان هناك. التطبيق غير منشور في المتجر السعودي (فُحص 2026-12-16).
+
+| الخيار | ممكن؟ | السبب |
+|---|---|---|
+| نقل التطبيق (App Transfer) إلى مدار | ❌ ليس الآن | يشترط نسخة واحدة على الأقل منشورة في App Store ([المصدر](https://developer.apple.com/help/app-store-connect/transfer-an-app/app-transfer-criteria)) |
+| حذف المعرّف من Barq Line وتسجيله عند مدار | فقط إذا لم يُرفع أي Build | «you cannot delete an explicit App ID for an app you uploaded to App Store Connect» ([المصدر](https://developer.apple.com/help/account/identifiers/delete-an-app-id)) |
+| **معرّف جديد لـ iOS (الموصى به)** | ✅ | `sa.org.alehsan.himma`. معرّف Android يبقى كما هو |
+
+**الاسم:** يُغيَّر اسم التطبيق في حساب Barq Line أو يُحذف سجله (Account Holder أو Admin) حتى يُتاح «همة - الإحسان» لحساب مدار. Apple لا تذكر صراحة متى يُتاح الاسم لحساب آخر.
+
+**ما يتغيّر في كود iOS مع المعرّف الجديد:** `project.pbxproj`، وتطبيق iOS جديد في Firebase مع `GoogleService-Info.plist` و `firebase_options.dart`، و `appStoreAppId` في `app_update.dart`.
+
 ### بحث عن حلول أخرى (2026-12-09)
 
 بعد أن تعطّل الهاتف، والرسائل السابقة (2026-11-24 و 2026-11-28) لم يأتِ عليها إلا تأكيد استلام آلي، بحثنا في منتديات Apple وأدلة المطوّرين:
