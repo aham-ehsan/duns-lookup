@@ -649,6 +649,28 @@ US$ 99
 - لا يُعاد الدفع إذا بقيت صفحة الحساب تعرض «Purchase your membership».
 - إذا لم يصل تأكيد العضوية حتى **الإثنين 2026-12-21**: يُطلب الدعم من الحالة 103023331470 بعد 11:00.
 
+**صفحة «Thank You» بعد الشراء:** Dec 16, 2026، و Order Total: US$ 99، و«We are processing your order and will send you an **activation email** when it's ready... up to two (2) business days».
+
+**⚠️ ملاحظة من الأسئلة الشائعة في نفس الصفحة:** «The payment information you provide must match exactly with your enrollment information. If this information does not match, your enrollment will be delayed and you may be asked to provide a copy of a government issued identification.» الدفع تم ببطاقة شخصية ليست باسم خالد ولا باسم الشركة، فقد يتأخر التفعيل أو تطلب Apple هوية.
+
+- لا يُعاد الدفع ولا يُلغى الطلب الآن. يُنتظر بريد التفعيل.
+- إذا سألت Apple: يُقال الواقع، أن الدفع تم ببطاقة مطوّر الشركة نيابة عنها. كل شخص يرفع هويته بنفسه من الرابط الرسمي، ولا تُحفظ صور الهويات في الريبو.
+- **للتجديد القادم:** بطاقة باسم الشركة أو باسم خالد.
+
+رد جاهز إذا سألت Apple عن اختلاف اسم البطاقة:
+
+```text
+Hello,
+
+The membership fee for enrollment M5QLJCC34R (MADAR ALTAMKEEN COMPANY) was paid with the personal card of our company's developer, on behalf of the company and with the cardholder's consent.
+
+Please let us know if you need any document from us, or if you prefer that we pay with a different card.
+
+Thank you,
+Khalid Alfouzan
+MADAR ALTAMKEEN COMPANY
+```
+
 ### بحث عن حلول أخرى (2026-12-09)
 
 بعد أن تعطّل الهاتف، والرسائل السابقة (2026-11-24 و 2026-11-28) لم يأتِ عليها إلا تأكيد استلام آلي، بحثنا في منتديات Apple وأدلة المطوّرين:
