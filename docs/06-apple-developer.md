@@ -567,6 +567,23 @@ To continue, the reference you provided for signature authority must complete th
 
 **النتيجة (2026-12-16، بعد 11:10):** ✅ البريد موجود، وكان **في Spam** في `info@`. يطلب من بدر تأكيد أن خالد يملك صلاحية إلزام الشركة باتفاقيات Apple، عبر «form on the Apple Developer website»، مع رمز تحقق لمرة واحدة موجود في البريد نفسه (**لا يُكتب الرمز في الريبو**). لا حاجة لرسالة إعادة الإرسال أدناه إلا إذا انتهت صلاحية الرمز أو الرابط. **درس:** يُفحص Spam بالبحث `in:anywhere` في كل مرة تغيّر فيها Apple حالة الطلب.
 
+**خانات نموذج التحقق (2026-12-16، لم يُرسل بعد):** القيم مطابقة للطلب M5QLJCC34R. الإقرار والإرسال **من بدر نفسه**.
+
+| القسم | الخانة | القيمة |
+|---|---|---|
+| Organization Information | Legal Entity Name | `MADAR ALTAMKEEN COMPANY` |
+| | Enrollment ID | `M5QLJCC34R` |
+| | Country code / Phone number | `966` / `560509111` (Extension فارغ) |
+| Applicant Information | Name | Khalid Alfouzan (معبّأ) |
+| | Job Title | `Board Member` |
+| | Work Email | `info@tmkeen.com.sa` |
+| | Does this applicant have the legal authority to bind your organization to the Apple Developer Program License Agreement? | يجيب بدر: Yes إذا كانت الشركة فوّضت خالد |
+| Your Information | Name | Bader Alabdulmunim (معبّأ) |
+| | Job Title | `Chairman of the Board` |
+| | Work Email | `bader@tmkeen.com.sa` |
+| | Are you the organization's owner/founder, executive team member, or another senior employee who can confirm the applicant's legal binding authority? | يجيب بدر عن نفسه (هو رئيس مجلس الإدارة) |
+| One-Time Verification Code | OTP Code | الرمز من بريد Apple (لا يُكتب هنا) |
+
 ```text
 Hello,
 
