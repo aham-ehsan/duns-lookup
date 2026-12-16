@@ -671,6 +671,23 @@ Khalid Alfouzan
 MADAR ALTAMKEEN COMPANY
 ```
 
+### 🎉 تفعّلت العضوية (2026-12-16، 12:17)
+
+وصل إلى `info@` بريدان: «**Welcome to the Apple Developer Program.**» و «**Welcome to App Store Connect.**». التفعيل تم بعد نحو 20 دقيقة من الشراء (11:58)، ولم تطلب Apple توضيحاً عن اختلاف اسم البطاقة.
+
+| البند | القيمة |
+|---|---|
+| Account Holder | Khalid Alfouzan، `info@tmkeen.com.sa` |
+| رقم الطلب (Order) | D005631263 |
+| مدة العضوية | سنة. تاريخ التجديد يُؤخذ من Membership details |
+
+**الخطوات القادمة:**
+
+1. https://developer.apple.com/account ← **Membership details**: تسجيل **Team ID** وتاريخ التجديد.
+2. https://appstoreconnect.apple.com ← **Users and Access**: إضافة مدير قسم التقنية (Admin) والمطوّر (App Manager)، كل واحد بحساب Apple الخاص به.
+3. عند إضافة أول تطبيق: Company Name = `Madar alTamkeen` (لا يتغيّر لاحقاً).
+4. صفحة سياسة الخصوصية على الموقع.
+
 ### بحث عن حلول أخرى (2026-12-09)
 
 بعد أن تعطّل الهاتف، والرسائل السابقة (2026-11-24 و 2026-11-28) لم يأتِ عليها إلا تأكيد استلام آلي، بحثنا في منتديات Apple وأدلة المطوّرين:
