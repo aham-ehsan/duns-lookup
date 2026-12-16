@@ -630,7 +630,7 @@ https://developer.apple.com/enroll/purchase، «**Complete your purchase**»: Me
 
 - الزر الصحيح: **Continue to payment** (الأزرق).
 - ⚠️ **لا يُضغط Withdraw enrollment** (الأحمر): يسحب الطلب.
-- **Billing Information:** بحروف إنجليزية وبدون فواصل أو شرطات أو رموز. العنوان هو المسجّل عند البنك للبطاقة. لبطاقة الشركة: Address Line 1 = `7481 Ayesha Bint Abi Bakr Street`، و City = `Buraidah`، و Region = Al Qassim، و Postal Code = `52363`. عنوان أي بطاقة شخصية لا يُكتب في الريبو.
+- **Billing Information:** بحروف إنجليزية وبدون فواصل أو شرطات أو رموز. العنوان هو المسجّل عند البنك للبطاقة. لبطاقة الشركة: Address Line 1 = `7481 Ayesha Bint Abi Bakr Street`، و City = `Buraidah`، و State, Province, or Region = `Saudi Arabia region` (الخيار الذي اختير في القائمة)، و Postal Code = `52363`، و Phone = `+966560509111`. قُبلت القيم بدون أخطاء (2026-12-16). عنوان أي بطاقة شخصية لا يُكتب في الريبو.
 - لا تُكتب بيانات البطاقة في الريبو.
 
 ### بحث عن حلول أخرى (2026-12-09)
