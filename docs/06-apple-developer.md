@@ -633,6 +633,22 @@ https://developer.apple.com/enroll/purchase، «**Complete your purchase**»: Me
 - **Billing Information:** بحروف إنجليزية وبدون فواصل أو شرطات أو رموز. العنوان هو المسجّل عند البنك للبطاقة. لبطاقة الشركة: Address Line 1 = `7481 Ayesha Bint Abi Bakr Street`، و City = `Buraidah`، و State, Province, or Region = `Saudi Arabia region` (الخيار الذي اختير في القائمة)، و Postal Code = `52363`، و Phone = `+966560509111`. قُبلت القيم بدون أخطاء (2026-12-16). عنوان أي بطاقة شخصية لا يُكتب في الريبو.
 - لا تُكتب بيانات البطاقة في الريبو.
 
+### 🎉 أُرسل طلب الشراء (2026-12-16)
+
+**الوقت:** قبل 11:59. بعد **Place Order** وصل بريد من Apple Developer Relations:
+
+```text
+Thank you for your order. Here's a summary of your order request, which will be processed within 2 business days. We'll notify you when your items are ready.
+
+Order Details:
+Apple Developer Program
+US$ 99
+```
+
+- هذا تأكيد استلام الطلب، **وليس تأكيد العضوية**. المعالجة خلال يومي عمل، أي حتى الجمعة **2026-12-18**.
+- لا يُعاد الدفع إذا بقيت صفحة الحساب تعرض «Purchase your membership».
+- إذا لم يصل تأكيد العضوية حتى **الإثنين 2026-12-21**: يُطلب الدعم من الحالة 103023331470 بعد 11:00.
+
 ### بحث عن حلول أخرى (2026-12-09)
 
 بعد أن تعطّل الهاتف، والرسائل السابقة (2026-11-24 و 2026-11-28) لم يأتِ عليها إلا تأكيد استلام آلي، بحثنا في منتديات Apple وأدلة المطوّرين:
