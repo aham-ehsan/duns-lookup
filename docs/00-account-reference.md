@@ -147,6 +147,7 @@
 | طلب البرنامج (الحالي) | Enrollment ID **M5QLJCC34R**، أُرسل **2026-11-28** بعد 12:55 من المتصفح، كـ **Company / Organization**، والموقع يعمل |
 | ✅ العضوية | **مفعّلة 2026-12-16 الساعة 12:17** (رقم الطلب D005631263). Account Holder: Khalid Alfouzan |
 | **Team ID** | `LJM7U99D5D` (يُستخدم في Xcode وبناء تطبيقات iOS) |
+| تطبيق «همة الإحسان» | Apple ID `6848147025`، Bundle ID `sa.org.alehsan.employee.apple`. أُرسل للمراجعة 2026-12-16 |
 | طلب البرنامج (الأول، سُحب) | Enrollment ID W25Z4X84PN، أُرسل 2026-11-23 قبل 11:57، و**سحبته Apple في نفس اليوم** لأن الموقع لم يكن يفتح |
 | بيانات المنظمة عند Apple | MADAR ALTAMKEEN COMPANY، D-U-N-S 986473058، Building Number 7481,Ayesha Bint Abi Bakr Street, Buraidah 52363. **بريد تأكيد Apple يعرض المنطقة Ash Sharqiyah** من D&B |
 | الموقع والهاتف في الطلب | `https://tmkeen.com.sa` و +966 560509111 |
